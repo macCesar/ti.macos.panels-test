@@ -1,0 +1,105 @@
+<Alloy>
+  <Window id="index" class="container">
+    <!-- Header con gradiente -->
+    <View class="header">
+      <Label class="appTitle">ti.macos.panels</Label>
+      <Label class="appSubtitle">Mac Catalyst File Panel APIs</Label>
+    </View>
+
+    <View id="columns">
+      <ScrollView id="controls">
+        <!-- Sección: Pick Folders -->
+        <View class="section">
+          <Label class="sectionTitle">📁 Pick Folders</Label>
+
+          <View id="pickFolderBtn" class="card" onClick="pickFolderClick">
+            <View class="cardLeft">
+              <Label class="cardIcon">📂</Label>
+            </View>
+            <View class="cardContent">
+              <Label class="cardTitle">pickFolder</Label>
+              <Label class="cardDesc">Select a single folder</Label>
+            </View>
+            <Label class="cardArrow">›</Label>
+          </View>
+        </View>
+
+        <!-- Sección: Pick Files -->
+        <View class="section">
+          <Label class="sectionTitle">📄 Pick Files</Label>
+
+          <View id="pickFileBtn" class="card" onClick="pickFileClick">
+            <View class="cardLeft">
+              <Label class="cardIcon">📃</Label>
+            </View>
+            <View class="cardContent">
+              <Label class="cardTitle">pickFile</Label>
+              <Label class="cardDesc">Select a single file</Label>
+            </View>
+            <Label class="cardArrow">›</Label>
+          </View>
+
+          <View id="pickFilesBtn" class="card" onClick="pickFilesClick">
+            <View class="cardLeft">
+              <Label class="cardIcon">📑</Label>
+            </View>
+            <View class="cardContent">
+              <Label class="cardTitle">pickFiles</Label>
+              <Label class="cardDesc">Select multiple files</Label>
+            </View>
+            <Label class="cardArrow">›</Label>
+          </View>
+        </View>
+
+        <!-- Sección: Open Documents -->
+        <View class="section">
+          <Label class="sectionTitle">📖 Open Documents</Label>
+
+          <View id="openDocumentBtn" class="card" onClick="openDocumentClick">
+            <View class="cardLeft">
+              <Label class="cardIcon">📖</Label>
+            </View>
+            <View class="cardContent">
+              <Label class="cardTitle">openDocument</Label>
+              <Label class="cardDesc">Open with UTI types</Label>
+            </View>
+            <Label class="cardArrow">›</Label>
+          </View>
+
+          <View id="openDocumentsBtn" class="card" onClick="openDocumentsClick">
+            <View class="cardLeft">
+              <Label class="cardIcon">📚</Label>
+            </View>
+            <View class="cardContent">
+              <Label class="cardTitle">openDocuments</Label>
+              <Label class="cardDesc">Open multiple documents</Label>
+            </View>
+            <Label class="cardArrow">›</Label>
+          </View>
+        </View>
+
+        <!-- Sección: Save File -->
+        <View class="section">
+          <Label class="sectionTitle">💾 Save File</Label>
+
+          <View id="saveFileBtn" class="card saveCard" onClick="saveFileClick">
+            <View class="cardLeft">
+              <Label class="cardIcon saveIcon">💾</Label>
+            </View>
+            <View class="cardContent">
+              <Label class="cardTitle">saveFile</Label>
+              <Label class="cardDesc">Save with custom name</Label>
+            </View>
+            <Label class="cardArrow">›</Label>
+          </View>
+        </View>
+      </ScrollView>
+
+      <!-- Result Panel -->
+      <View class="resultSection">
+        <Label class="resultTitle">Result</Label>
+        <TextArea id="infoLabel" class="resultText" editable="false" touchEnabled="true" value="Ready" />
+      </View>
+    </View>
+  </Window>
+</Alloy>
